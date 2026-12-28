@@ -2403,12 +2403,17 @@ button {
 }
 
 @media (max-width: 768px) {
-    .skills-grid {
+    .skill-board {
         grid-template-columns: 1fr;
     }
 
     .skill-card {
         width: 100%;
-        min-height: 350px;
+        min-width: 0;
+        box-sizing: border-box;
+    }
+
+    .skill-card h3 {
+        overflow-wrap: break-word;
     }
 }
